@@ -1,0 +1,20 @@
+
+Iterations pour 90 % : 11000
+Iterations pour 95 % : 65000
+Iterations totales : 199000
+Err finale : 0.014798
+Taux entrainement : 96.8 %
+Temps : 28.5 s
+Taux test : 96.49 %
+
+Chiffre | Images | Bonnes | Taux | Confusion la plus frequente
+0 | 980 | 971 | 99.08 % | 5 (3 fois)
+1 | 1135 | 1117 | 98.41 % | 6 (5 fois)
+2 | 1032 | 990 | 95.93 % | 0 (10 fois)
+3 | 1010 | 965 | 95.54 % | 7 (12 fois)
+4 | 982 | 948 | 96.54 % | 9 (20 fois)
+5 | 892 | 846 | 94.84 % | 6 (13 fois)
+6 | 958 | 930 | 97.08 % | 0 (9 fois)
+7 | 1028 | 988 | 96.11 % | 2 (14 fois)
+8 | 974 | 937 | 96.20 % | 0 (8 fois)
+9 | 1009 | 957 | 94.85 % | 4 (12 fois)
